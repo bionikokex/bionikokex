@@ -1,16 +1,16 @@
-## Hi there 👋
+# SDET / Test Automation
 
-<!--
-**bionikokex/bionikokex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Разрабатываю инструменты и фреймворки для тестирования. Работаю с E2E и API, интеграцией тестов в CI и нагрузочным тестированием. Использую LLM-ассистентов в разработке.
 
-Here are some ideas to get you started:
+## Направления
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- E2E/API и инструменты: TypeScript, JavaScript, Playwright, Cucumber, BDD, Postman, REST, Allure, SDK/DSL.
+- Нагрузочное тестирование и мониторинг: JMeter, k6, Artillery, Grafana, InfluxDB.
+- Инфраструктура: CI/CD, Git, Docker, Kubernetes, Linux.
+- Разработка и данные: C#/.NET Core, Python, React, PostgreSQL, MongoDB, Redis, ClickHouse, S3; настройка ETL-пайплайнов с Airflow.
+
+## Репозитории
+
+- [dotnet-automation](https://github.com/bionikokex/dotnet-automation)
+- [performance-testing-k6-ts](https://github.com/bionikokex/performance-testing-k6-ts)
+
